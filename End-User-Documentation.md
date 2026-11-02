@@ -1,3 +1,3 @@
 # Contents
 
-[End User Documentation](https://github.com/retro-vault/open-look/wiki/End-User-Documentation)
+[Running processes at start-up](https://github.com/retro-vault/open-look/wiki/Running-processes-at-startup)
